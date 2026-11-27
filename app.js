@@ -9,7 +9,7 @@ const portfolio = {
         "nome": "Kaio Felippe",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
         "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "foto": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAQqqj99Rc19MfIfCLNg5qXdxDmVA0cgHD6kz3d7BKTgV1qdvzI63PjFC8&s=10",
         "links": [
             {
                 "rotulo": "GitHub",
@@ -26,17 +26,25 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "Meu nome é Kaio Felippe Santos Vieira, sou um homem que completou 18 anos a pouco tempo e busca aprender muito com a vida e viver muio, realizar meus sonhos e conquistar meus objetivos com meu esforço e trabalho, gosto de conhecer gente nova e de viajar, e aprender com pessoas e com a vida, amo muito ficar com minha família e amigos, pretendo conquistar muito ainda e me tornar um bom marido e um bom pai no futuro."
         },
         {
             "id": "habilidades",
             "titulo": "Habilidades",
             "tipo": "lista",
             "itens": [
-                "HTML & CSS",
+              "Carrego sua bolsa",
+              "Jogo futebol",
+              "Aprendo rápido",
+              "Responsabilidade",
+              "Criatividade",
+              "Comunicação",
+              "Autoconhecimento",
+                "HTML & CSS",,
                 "JavaScript",
                 "Git & GitHub",
                 "Lógica de Programação"
+
             ]
         },
         {
