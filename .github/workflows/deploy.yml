@@ -1,4 +1,4 @@
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    name: CI/CD - Validar e Publicar na Vercel
+name: CI/CD - Validar e Publicar na Vercel
 
 on:
   push:
